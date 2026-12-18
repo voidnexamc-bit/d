@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "axclient",
+  "version": "${version}",
+  "name": "AxClient",
+  "description": "AxClient - gözlük logolu client modu.",
+  "authors": ["Ax"],
+  "license": "MIT",
+  "icon": "assets/axclient/icon.png",
+  "environment": "client",
+  "mixins": ["axclient.mixins.json"],
+  "entrypoints": {
+    "client": ["com.axclient.AxClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
